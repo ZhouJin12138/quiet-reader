@@ -178,7 +178,8 @@ partial class QuietReader {
         try{
             if(args.Contains("--uninstall")){BeginRemoval();return 0;}
             if(args.Contains("--remove-keep")||args.Contains("--remove-data")){FinishRemoval(args.Contains("--remove-data"));return 0;}
-            if(Path.GetFileName(Exe)=="安装轻阅.exe"||args.Contains("--install")){Install(false);return 0;}
+            string exeName=Path.GetFileName(Exe);
+            if(exeName=="安装轻阅.exe"||exeName.IndexOf("Setup",StringComparison.OrdinalIgnoreCase)>=0||args.Contains("--install")){Install(false);return 0;}
             if(test){var app=new Application{ShutdownMode=ShutdownMode.OnExplicitShutdown};return Test();}
             bool owner;
             using(var guard=new System.Threading.Mutex(true,"Local\\QuietReader",out owner)){

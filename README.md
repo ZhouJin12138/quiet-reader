@@ -38,14 +38,14 @@
 
 ### 方式一：便携版（解压即用）
 
-1. 前往 [Releases 页面](https://github.com/ZhouJin12138/quiet-reader/releases/latest) 下载 `轻阅4.0便携版.zip`。
+1. 前往 [Releases 页面](https://github.com/ZhouJin12138/quiet-reader/releases/latest) 下载 `QuietReader-4.0-Portable.zip`（便携版）。
 2. 把压缩包**完整解压**到一个可写的个人文件夹（例如桌面或文档目录，不要直接在压缩包预览窗口里双击运行）。
 3. 双击 `轻阅.exe` 启动。首次打开会自动生成一本《轻阅入门》，方便直接试手。
 4. 把本地的 TXT、EPUB、PDF、Markdown 或 HTML 文件（也可以是整个文件夹）直接拖到小窗或书架中，即可开始阅读。
 
 ### 方式二：独立安装版（带桌面快捷方式）
 
-1. 在 [Releases 页面](https://github.com/ZhouJin12138/quiet-reader/releases/latest) 下载 `安装轻阅.exe` 并双击运行。
+1. 在 [Releases 页面](https://github.com/ZhouJin12138/quiet-reader/releases/latest) 下载 `QuietReader-4.0-Setup.exe`（独立安装程序）并双击运行。
 2. 确认后程序会安装到当前用户的个人目录（`%LOCALAPPDATA%\Programs\QuietReader`）并创建桌面快捷方式，不需要管理员权限。
 3. 如果你先用了便携版并已经导入了书籍，可以在便携版里按 `F4` →「数据与版本」→「安装到个人目录」，程序会把现有书籍、封面和进度一并复制过去，同时保留目标目录里已有的同名文件。
 

@@ -98,7 +98,7 @@ try {
             $releaseDir = Join-Path $distDir 'release'
             New-Item -ItemType Directory -Path $releaseDir -Force | Out-Null
 
-            $installerExe = Join-Path $releaseDir '安装轻阅.exe'
+            $installerExe = Join-Path $releaseDir 'QuietReader-4.0-Setup.exe'
             Copy-Item -LiteralPath $outExe -Destination $installerExe -Force
 
             $portableStage = Join-Path $buildRoot 'portable'
@@ -106,7 +106,7 @@ try {
             Copy-Item -LiteralPath $outExe -Destination (Join-Path $portableStage '轻阅.exe') -Force
             Copy-Item -LiteralPath (Join-Path $PSScriptRoot '说明.txt') -Destination (Join-Path $portableStage '说明.txt') -Force
 
-            $zipPath = Join-Path $releaseDir '轻阅4.0便携版.zip'
+            $zipPath = Join-Path $releaseDir 'QuietReader-4.0-Portable.zip'
             if (Test-Path -LiteralPath $zipPath) { Remove-Item -LiteralPath $zipPath -Force }
             Add-Type -AssemblyName System.IO.Compression.FileSystem
             [System.IO.Compression.ZipFile]::CreateFromDirectory($portableStage, $zipPath, [System.IO.Compression.CompressionLevel]::Optimal, $false)
