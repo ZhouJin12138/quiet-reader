@@ -1,0 +1,17 @@
+dist/
+build-*/
+stage4/
+*.tmp
+*.bak
+*.log
+reader.xml
+Books/
+Covers/
+Backups/
+轻阅.exe
+安装轻阅.exe
+轻阅入门.txt
+阅读.txt
+.test-folder
+Thumbs.db
+desktop.ini

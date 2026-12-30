@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="330" viewBox="0 0 1200 330"
+     role="img" aria-labelledby="presets-title presets-desc">
+  <title id="presets-title">轻阅 4.0 六种内置场景预设</title>
+  <desc id="presets-desc">按 Ctrl+1 至 Ctrl+6 一键切换办公、字幕、日常、深读、便签、极简六种悬浮小窗排版预设。</desc>
+
+  <rect x="1" y="1" width="1198" height="328" rx="22" fill="#F7F8F5" stroke="#C8D7D0" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="44" y="52"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+        font-size="26" font-weight="700" fill="#192F2C">六种场景预设</text>
+  <rect x="218" y="26" width="166" height="34" rx="10" fill="#E3EFE9"/>
+  <text x="301" y="49" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace"
+        font-size="19" font-weight="700" fill="#216F5B">Ctrl + 1 至 6</text>
+  <text x="404" y="50"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+        font-size="19" fill="#60736F">支持随时把当前外观保存为「我的预设」</text>
+
+  <!-- Row 1: Presets 1, 2, 3 -->
+  <g transform="translate(44 82)">
+    <!-- 1. 办公 -->
+    <g transform="translate(0 0)">
+      <rect width="356" height="104" rx="14" fill="#FFFFFF" stroke="#D5E1DB" stroke-width="1.2"/>
+      <rect x="16" y="16" width="76" height="28" rx="7" fill="#E6F0EB"/>
+      <text x="54" y="36" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#216F5B">Ctrl+1</text>
+      <text x="104" y="37" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="21" font-weight="700" fill="#192F2C">办公</text>
+      <rect x="16" y="56" width="324" height="30" rx="6" fill="none" stroke="#9DB1A8" stroke-width="1.2" stroke-dasharray="5 4"/>
+      <text x="26" y="77" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="18" fill="#242830">1 行 · 纯透明底 · 460 px</text>
+    </g>
+
+    <!-- 2. 字幕 -->
+    <g transform="translate(378 0)">
+      <rect width="356" height="104" rx="14" fill="#FFFFFF" stroke="#D5E1DB" stroke-width="1.2"/>
+      <rect x="16" y="16" width="76" height="28" rx="7" fill="#E6F0EB"/>
+      <text x="54" y="36" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#216F5B">Ctrl+2</text>
+      <text x="104" y="37" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="21" font-weight="700" fill="#192F2C">字幕</text>
+      <rect x="16" y="56" width="324" height="30" rx="6" fill="#222529" fill-opacity="0.58"/>
+      <text x="26" y="77" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="18" fill="#F4F6F7">2 行 · 半透石墨 · 640 px</text>
+    </g>
+
+    <!-- 3. 日常 -->
+    <g transform="translate(756 0)">
+      <rect width="356" height="104" rx="14" fill="#FFFFFF" stroke="#D5E1DB" stroke-width="1.2"/>
+      <rect x="16" y="16" width="76" height="28" rx="7" fill="#E6F0EB"/>
+      <text x="54" y="36" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#216F5B">Ctrl+3</text>
+      <text x="104" y="37" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="21" font-weight="700" fill="#192F2C">日常</text>
+      <rect x="16" y="56" width="324" height="30" rx="6" fill="#222529" fill-opacity="0.92"/>
+      <text x="26" y="77" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="18" fill="#E8EBED">4 行 · 90% 石墨 · 560 px</text>
+    </g>
+  </g>
+
+  <!-- Row 2: Presets 4, 5, 6 -->
+  <g transform="translate(44 202)">
+    <!-- 4. 深读 -->
+    <g transform="translate(0 0)">
+      <rect width="356" height="104" rx="14" fill="#FFFFFF" stroke="#D5E1DB" stroke-width="1.2"/>
+      <rect x="16" y="16" width="76" height="28" rx="7" fill="#E6F0EB"/>
+      <text x="54" y="36" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#216F5B">Ctrl+4</text>
+      <text x="104" y="37" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="21" font-weight="700" fill="#192F2C">深读</text>
+      <rect x="16" y="56" width="324" height="30" rx="6" fill="#F4E9D1" stroke="#DFCFAF" stroke-width="1"/>
+      <text x="26" y="77" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="18" fill="#483929">12 行 · 暖纸缩进 · 740 px</text>
+    </g>
+
+    <!-- 5. 便签 -->
+    <g transform="translate(378 0)">
+      <rect width="356" height="104" rx="14" fill="#FFFFFF" stroke="#D5E1DB" stroke-width="1.2"/>
+      <rect x="16" y="16" width="76" height="28" rx="7" fill="#E6F0EB"/>
+      <text x="54" y="36" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#216F5B">Ctrl+5</text>
+      <text x="104" y="37" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="21" font-weight="700" fill="#192F2C">便签</text>
+      <rect x="16" y="56" width="324" height="30" rx="6" fill="#F4E9D1" fill-opacity="0.96" stroke="#DFCFAF" stroke-width="1"/>
+      <text x="26" y="77" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="18" fill="#483929">6 行 · 窄栏暖纸 · 300 px</text>
+    </g>
+
+    <!-- 6. 极简 -->
+    <g transform="translate(756 0)">
+      <rect width="356" height="104" rx="14" fill="#FFFFFF" stroke="#D5E1DB" stroke-width="1.2"/>
+      <rect x="16" y="16" width="76" height="28" rx="7" fill="#E6F0EB"/>
+      <text x="54" y="36" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#216F5B">Ctrl+6</text>
+      <text x="104" y="37" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="21" font-weight="700" fill="#192F2C">极简</text>
+      <rect x="16" y="56" width="324" height="30" rx="6" fill="#F5F5F2" stroke="#D8DBD6" stroke-width="1"/>
+      <text x="26" y="77" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="18" fill="#5A6068">1 行 · 柔灰窄条 · 320 px</text>
+    </g>
+  </g>
+</svg>

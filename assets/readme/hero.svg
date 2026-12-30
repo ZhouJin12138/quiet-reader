@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="370" viewBox="0 0 1200 370"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">轻阅 4.0 — Windows 桌面悬浮阅读器</title>
+  <desc id="hero-desc">轻阅 4.0（QuietReader）：约 160 KB 零依赖单文件 Windows 桌面悬浮阅读器，支持全局显隐、按住预览、鼠标穿透与多格式离线阅读。</desc>
+
+  <defs>
+    <filter id="card-shadow" x="-8%" y="-12%" width="116%" height="132%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#142420" flood-opacity="0.16"/>
+    </filter>
+    <filter id="soft-shadow" x="-8%" y="-12%" width="116%" height="132%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#142420" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F8F5"/>
+      <stop offset="100%" stop-color="#EEF3EF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="1198" height="368" rx="24" fill="url(#bg-grad)" stroke="#C6D5CE" stroke-width="2"/>
+
+  <!-- Subtle architectural vertical divider -->
+  <line x1="648" y1="42" x2="648" y2="328" stroke="#D7E2DC" stroke-width="1.5"/>
+
+  <!-- Left: Brand Identity & Plain-language Promise -->
+  <g id="title-block" transform="translate(56 48)">
+    <!-- Open-book badge using QuietReader's exact UI vector path -->
+    <rect x="0" y="0" width="60" height="60" rx="14" fill="#216F5B"/>
+    <g transform="translate(13 15) scale(1.88)">
+      <path d="M0 0 Q4 -1 9 3 Q14 -1 18 0 V14 Q14 13 9 17 Q4 13 0 14 Z M9 3 V17"
+            fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Title & Version -->
+    <text x="78" y="45"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+          font-size="48" font-weight="700" fill="#192F2C">轻阅</text>
+    <rect x="190" y="13" width="66" height="34" rx="17" fill="#D9EBE3"/>
+    <text x="223" y="37" text-anchor="middle"
+          font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace"
+          font-size="20" font-weight="700" fill="#216F5B">4.0</text>
+    <text x="272" y="39"
+          font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace"
+          font-size="21" font-weight="500" fill="#60736F">QuietReader</text>
+
+    <!-- One-sentence value -->
+    <text x="0" y="114"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+          font-size="25" font-weight="600" fill="#192F2C">Windows 桌面悬浮阅读器 · 160 KB 单文件</text>
+
+    <!-- Supporting highlights -->
+    <text x="0" y="156"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+          font-size="20" fill="#4D625E">零额外依赖，解压即读。一键隐蔽、按住预览与鼠标穿透，</text>
+    <text x="0" y="188"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+          font-size="20" fill="#4D625E">支持 TXT / EPUB / PDF / Markdown / HTML 离线导入。</text>
+
+    <!-- Spec pills -->
+    <g transform="translate(0 226)">
+      <rect x="0" y="0" width="184" height="38" rx="10" fill="#FFFFFF" stroke="#C8D7D0" stroke-width="1.2"/>
+      <text x="92" y="26" text-anchor="middle"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', sans-serif"
+            font-size="18" font-weight="600" fill="#192F2C">Win 10 / 11 x64</text>
+
+      <rect x="196" y="0" width="164" height="38" rx="10" fill="#FFFFFF" stroke="#C8D7D0" stroke-width="1.2"/>
+      <text x="278" y="26" text-anchor="middle"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', sans-serif"
+            font-size="18" font-weight="600" fill="#216F5B">纯离线本地运行</text>
+
+      <rect x="372" y="0" width="186" height="38" rx="10" fill="#FFFFFF" stroke="#C8D7D0" stroke-width="1.2"/>
+      <text x="465" y="26" text-anchor="middle"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', sans-serif"
+            font-size="18" font-weight="600" fill="#60736F">便携 / 安装双模式</text>
+    </g>
+  </g>
+
+  <!-- Right: Native Floating Reader Cards + Signature Hotkeys -->
+  <g id="project-proof" transform="translate(684 44)">
+    <!-- Back card: Warm paper theme -->
+    <g transform="translate(30 0)" filter="url(#soft-shadow)">
+      <rect x="0" y="0" width="424" height="96" rx="12" fill="#F4E9D1" stroke="#DFCFAF" stroke-width="1"/>
+      <rect x="404" y="0" width="6" height="18" rx="2" fill="#A35B38"/>
+      <text x="20" y="38"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+            font-size="19" fill="#483929">　　清风徐来，水波不兴。举酒属客，</text>
+      <text x="20" y="70"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+            font-size="19" fill="#483929">诵明月之诗，歌窈窕之章。</text>
+    </g>
+
+    <!-- Middle card: Pine green theme -->
+    <g transform="translate(14 54)" filter="url(#soft-shadow)">
+      <rect x="0" y="0" width="430" height="92" rx="12" fill="#172D2A" stroke="#254540" stroke-width="1"/>
+      <rect x="410" y="0" width="6" height="18" rx="2" fill="#E8C38C"/>
+      <text x="20" y="38"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+            font-size="19" fill="#D7EBE3">复行数十步，豁然开朗。土地平旷，屋舍</text>
+      <text x="20" y="68"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+            font-size="19" fill="#D7EBE3">俨然，有良田、美池、桑竹之属。</text>
+    </g>
+
+    <!-- Front focal card: Graphite floating reader with bookmark ribbon -->
+    <g transform="translate(0 104)" filter="url(#card-shadow)">
+      <rect x="0" y="0" width="460" height="122" rx="12" fill="#222529" stroke="#363B42" stroke-width="1"/>
+      <!-- Top-right signature bookmark ribbon -->
+      <rect x="438" y="0" width="6" height="20" rx="2" fill="#E8C38C"/>
+      <text x="22" y="38"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+            font-size="19" fill="#E8EBED">至若春和景明，波澜不惊，上下天光，一碧万顷，</text>
+      <text x="22" y="70"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+            font-size="19" fill="#E8EBED">沙鸥翔集，锦鳞游泳，岸芷汀兰，郁郁青青。</text>
+      <text x="22" y="102"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif"
+            font-size="19" fill="#C7D0D6">浮光跃金，静影沉璧，渔歌互答，此乐何极！</text>
+    </g>
+
+    <!-- Hotkey quick cues -->
+    <g transform="translate(0 248)">
+      <rect x="0" y="0" width="222" height="40" rx="10" fill="#FFFFFF" stroke="#C8D7D0" stroke-width="1.2"/>
+      <text x="16" y="27"
+            font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace"
+            font-size="18" font-weight="700" fill="#216F5B">Ctrl+Alt+Q</text>
+      <text x="136" y="27"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', sans-serif"
+            font-size="18" fill="#4D625E">全局显隐</text>
+
+      <rect x="234" y="0" width="226" height="40" rx="10" fill="#FFFFFF" stroke="#C8D7D0" stroke-width="1.2"/>
+      <text x="250" y="27"
+            font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace"
+            font-size="18" font-weight="700" fill="#216F5B">Ctrl+Alt+E</text>
+      <text x="370" y="27"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', sans-serif"
+            font-size="18" fill="#4D625E">按住预览</text>
+    </g>
+  </g>
+</svg>
