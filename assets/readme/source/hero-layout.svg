@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="400" viewBox="0 0 1200 400"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">轻阅 4.0（QuietReader）— Windows 桌面悬浮阅读器</title>
+  <desc id="hero-desc">深墨极简风格混合构图首图：左侧呈现轻阅 4.0 标志、定位与快捷操作胶囊，右侧在暗房取景框内合成透明底手绘桌面阅读插画。</desc>
+
+  <defs>
+    <linearGradient id="dark-canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171B20"/>
+      <stop offset="100%" stop-color="#12161A"/>
+    </linearGradient>
+    <radialGradient id="mint-glow" cx="76%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#4CC3A2" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4CC3A2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold-glow" cx="24%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#E8C38C" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#E8C38C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stage-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F2F4F2" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Dark Graphite Studio Canvas -->
+  <rect x="1" y="1" width="1198" height="398" rx="26" fill="url(#dark-canvas)" stroke="#2C343E" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="398" rx="26" fill="url(#mint-glow)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="26" fill="url(#gold-glow)"/>
+
+  <!-- Left Column: Brand Lockup & Plain-Language Value -->
+  <g id="title-block" transform="translate(56 42)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif">
+    <!-- Eyebrow with luminous bookmark-gold dot -->
+    <g transform="translate(0 0)">
+      <circle cx="6" cy="8" r="5" fill="#E8C38C"/>
+      <text x="20" y="14" fill="#4CC3A2" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="700" letter-spacing="1.6">WINDOWS 10/11 X64 · 160 KB 单文件</text>
+    </g>
+
+    <!-- QuietReader Open-Book Badge + Wordmark -->
+    <g transform="translate(0 36)">
+      <rect x="0" y="0" width="66" height="66" rx="16" fill="#216F5B" stroke="#369A7E" stroke-width="1.2"/>
+      <g transform="translate(15 17) scale(2.0)">
+        <path d="M0 0 Q4 -1 9 3 Q14 -1 18 0 V14 Q14 13 9 17 Q4 13 0 14 Z M9 3 V17"
+              fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="84" y="51" fill="#F4F6F5" font-size="54" font-weight="800">轻阅</text>
+      <rect x="206" y="14" width="68" height="36" rx="18" fill="#1F3A33" stroke="#2F6E5D" stroke-width="1.2"/>
+      <text x="240" y="39" text-anchor="middle" fill="#63D3B3" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" font-weight="700">4.0</text>
+      <text x="290" y="42" fill="#8C9C99" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" font-weight="600">QuietReader</text>
+    </g>
+
+    <!-- Bookmark-gold signature rule -->
+    <rect x="0" y="120" width="64" height="5" rx="2.5" fill="#E8C38C"/>
+
+    <!-- Core plain-language value -->
+    <text x="0" y="168" fill="#F2F4F2" font-size="27" font-weight="700">悬浮在桌面一角的隐蔽阅读器</text>
+    <text x="0" y="206" fill="#A5B3B0" font-size="20">一键显隐、按住穿透预览，拖入本地书即读。</text>
+
+    <!-- Keycap & Offline Spec Pills -->
+    <g transform="translate(0 234)">
+      <rect x="0" y="0" width="290" height="42" rx="11" fill="#20262D" stroke="#343E49" stroke-width="1.3"/>
+      <text x="16" y="28" fill="#63D3B3" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700">Ctrl+Alt+Q</text>
+      <text x="138" y="28" fill="#DCE4E2" font-size="18" font-weight="600">全局显隐 / 预览</text>
+
+      <rect x="304" y="0" width="174" height="42" rx="11" fill="#1B2E29" stroke="#2D6A59" stroke-width="1.3"/>
+      <text x="391" y="28" text-anchor="middle" fill="#63D3B3" font-size="18" font-weight="700">纯离线 · 零依赖</text>
+    </g>
+
+    <!-- Footer subtle metadata hairline -->
+    <path d="M0 298 H482" stroke="#272F38" stroke-width="1.2"/>
+    <text x="0" y="324" fill="#7D8C89" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600">TXT · EPUB · PDF (OCR) · MD · HTML   ·   MIT</text>
+  </g>
+
+  <!-- Right Stage: Dark Studio Floating Window Frame + Transparent Editorial Spot Illustration -->
+  <g id="hybrid-stage" transform="translate(580 26)">
+    <!-- Stage container -->
+    <rect x="0" y="0" width="584" height="348" rx="20" fill="#1D2228" stroke="#313A44" stroke-width="1.5"/>
+    <rect x="14" y="14" width="556" height="320" rx="13" fill="url(#stage-dots)"/>
+
+    <!-- QuietReader signature top-right bookmark ribbon inside the stage -->
+    <rect x="536" y="0" width="8" height="28" rx="2" fill="#E8C38C"/>
+
+    <!-- Subtle L-corner framing marks -->
+    <g fill="none" stroke="#4CC3A2" stroke-opacity="0.55" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 38 V22 C18 19.8 19.8 18 22 18 H38"/>
+      <path d="M546 18 H562 C564.2 18 566 19.8 566 22 V38"/>
+      <path d="M18 310 V326 C18 328.2 19.8 330 22 330 H38"/>
+      <path d="M546 330 H562 C564.2 330 566 328.2 566 326 V310"/>
+    </g>
+
+    <!-- Minimal top stage status line -->
+    <text x="48" y="38" fill="#8C9C99" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.2">PINNED · 0%–100% OPACITY</text>
+    <g transform="translate(408 20)">
+      <rect x="0" y="0" width="114" height="26" rx="13" fill="#2A241A" stroke="#6B5636" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4" fill="#E8C38C"/>
+      <text x="27" y="18" fill="#E8C38C" font-family="-apple-system, 'Microsoft YaHei UI', sans-serif" font-size="13.5" font-weight="700">悬浮书签</text>
+    </g>
+
+    <!-- Transparent Editorial Spot Illustration -->
+    <image href="./hero-subject.png" x="52" y="32" width="480" height="296" preserveAspectRatio="xMidYMid meet"/>
+
+    <!-- Minimal bottom page-progress hairline mimicking QuietReader's bookshelf progress bar -->
+    <g transform="translate(48 324)">
+      <rect x="0" y="0" width="488" height="4" rx="2" fill="#2C3540"/>
+      <rect x="0" y="0" width="234" height="4" rx="2" fill="#4CC3A2"/>
+      <circle cx="234" cy="2" r="4.5" fill="#E8C38C"/>
+    </g>
+  </g>
+</svg>

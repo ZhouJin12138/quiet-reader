@@ -1,0 +1,14 @@
+Asset type: transparent cutout editorial spot illustration for the QuietReader 4.0 (轻阅) dark-studio GitHub README hero.
+
+Scene & composition (horizontal 3:2):
+- Minimal round-headed reader character with thin round glasses seated calmly at a sleek dark-slate desktop/laptop corner.
+- A sleek floating dark-graphite reading card hovering near the lower edge of the screen, accented with QuietReader's signature vertical warm-gold (#E8C38C) bookmark ribbon at the top-right corner and abstract horizontal reading lines (no text).
+- An open warm-paper (#F4E9D1) book resting beside the laptop with delicate drifting pages and restrained pine-mint (#4CC3A2) & pine-green (#216F5B) accents.
+
+Visual style:
+- Crisp editorial graphic ink-and-cel spot illustration: bold clean `#0E1216` ink outlines, crisp flat fills (`#F4F5F2`, `#F4E9D1`, `#222529`, `#216F5B`, `#4CC3A2`, `#E8C38C`), subtle halftone dot shading, clean hard-edged outer silhouette.
+
+Background & constraints:
+- Perfectly flat solid `#FF00FF` chroma-key background (no magenta in the subject, no cast shadow or outer glow onto background).
+- Generous empty margin around all four sides.
+- ZERO text, ZERO letters, ZERO numbers, ZERO logos, ZERO watermarks.

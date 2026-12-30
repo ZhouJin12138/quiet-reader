@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="142" viewBox="0 0 1200 142"
+     role="img" aria-labelledby="s4-title s4-desc">
+  <title id="s4-title">04 零额外依赖编译，与使用边界说明</title>
+  <desc id="s4-desc">第四章：使用 Windows 自带编译器构建轻阅 4.0，以及 PDF 识别、EPUB 加密与离线边界说明。</desc>
+  <defs>
+    <pattern id="s4-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F2F4F2" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="140" rx="22" fill="#16191D" stroke="#2B323B" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="140" rx="22" fill="url(#s4-dots)"/>
+  <rect x="1150" y="1" width="8" height="30" rx="2" fill="#4CC3A2"/>
+  <g transform="translate(52 34)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif">
+    <text x="0" y="14" fill="#E8C38C" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="700" letter-spacing="2.4">04 · BUILD &amp; BOUNDARIES</text>
+    <rect x="0" y="28" width="52" height="5" rx="2.5" fill="#4CC3A2"/>
+    <text x="0" y="84" fill="#F2F4F2" font-size="40" font-weight="700">零额外依赖编译，与使用边界说明</text>
+  </g>
+  <text x="1046" y="108" fill="#F2F4F2" fill-opacity="0.08" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="76" font-weight="800">04</text>
+</svg>
